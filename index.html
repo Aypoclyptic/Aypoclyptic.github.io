@@ -54,8 +54,35 @@
             border-left: 4px solid #ffb703;
             padding: 15px 20px;
             border-radius: 4px;
-            margin-bottom: 25px;
+            margin-bottom: 35px;
             font-style: italic;
+        }
+
+        /* Meme Gallery Layout */
+        .gallery-title { color: #ffffff; font-size: 1.8rem; margin-top: 30px; margin-bottom: 20px; text-align: center; }
+        .meme-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            max-width: 1000px;
+            margin: 0 auto 35px auto;
+        }
+        .meme-card {
+            background: #161b22;
+            border: 2px solid #30363d;
+            border-radius: 12px;
+            overflow: hidden;
+            cursor: pointer;
+            transition: transform 0.2s, border-color 0.2s;
+        }
+        .meme-card:hover {
+            transform: scale(1.04);
+            border-color: #bd53ed;
+        }
+        .meme-card img {
+            width: 100%;
+            height: auto;
+            display: block;
         }
 
         /* DAO Checklist Board */
@@ -91,33 +118,6 @@
         .disciple-card h4 { color: #ffb703; margin: 0 0 5px 0; font-size: 1.2rem; }
         .disciple-card p { color: #8b949e; margin: 0; font-size: 0.95rem; font-style: italic; }
 
-        /* Meme Gallery Layout */
-        .gallery-title { color: #ffffff; font-size: 2rem; margin-bottom: 20px; }
-        .meme-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 25px;
-            max-width: 1000px;
-            margin: 0 auto;
-        }
-        .meme-card {
-            background: #161b22;
-            border: 2px solid #30363d;
-            border-radius: 12px;
-            overflow: hidden;
-            cursor: pointer;
-            transition: transform 0.2s, border-color 0.2s;
-        }
-        .meme-card:hover {
-            transform: scale(1.04);
-            border-color: #bd53ed;
-        }
-        .meme-card img {
-            width: 100%;
-            height: auto;
-            display: block;
-        }
-
         /* Lightbox Overlay */
         .lightbox {
             display: none;
@@ -150,11 +150,11 @@
 </head>
 <body>
 
-    <!-- Main Title -->
+    <!-- Main Title Banner -->
     <h1>FROM DRUNKEN BUNNY TO IP MASTER</h1>
     <div class="ticker">$GRAPE - UNLOCK THE DAO OF IP</div>
 
-    <!-- LORE SECTION -->
+    <!-- MAIN INTERACTIVE SECTION -->
     <div class="story-section">
         <h2>The Legend of the Grape Pit</h2>
         
@@ -163,6 +163,26 @@
             "A bunny in China allegedly snuck into the grape-fermenting pit and got very drunk..." This wasn't just a news headline. This was the catalyst for a blockchain revolution.
         </div>
 
+        <!-- NEW PLACEMENT: GALLERY RIGHT AFTER THE LEGEND INTRODUCTION -->
+        <h3 class="gallery-title">The Meme Vault</h3>
+        <div class="meme-grid">
+            <!-- IMAGE 1: Passed-out Bunny Image -->
+            <div class="meme-card" onclick="openMe(this)">
+                <img src="https://i.postimg.cc/T3MMqDh9/1000062723.jpg" alt="The Viral Incident">
+            </div>
+
+            <!-- IMAGE 2: Classroom Image -->
+            <div class="meme-card" onclick="openMe(this)">
+                <img src="https://i.postimg.cc/25HCwSPM/Designer-(2).jpg" alt="The Master's Classroom">
+            </div>
+
+            <!-- IMAGE 3: Martial Arts Poster -->
+            <div class="meme-card" onclick="openMe(this)">
+                <img src="https://i.postimg.cc/dtdtYvyH/Designer.png" alt="From Drunken Bunny To IP Master">
+            </div>
+        </div>
+
+        <!-- STORY CONTINUES WITH CHAPTER 1 -->
         <h3>Chapter 1: The Accidental Fermentation</h3>
         <p>
             Deep within the ancient mountains of China, a simple bunny was foraging near a secret vineyard. Misjudging his leap, he tumbled directly into a massive, hidden stone pit overflowing with fermenting grapes. He didn't just survive—he got completely, historically, gloriously drunk. Passed out flat on his back, his heavy eyes and grape-stained belly became legendary.
@@ -205,25 +225,6 @@
         <div class="disciple-card">
             <h4>CZ CRYPTO</h4>
             <p>Binance Guy</p>
-        </div>
-    </div>
-
-    <!-- MEME VAULT GALLERY -->
-    <h2 class="gallery-title">The Meme Vault</h2>
-    <div class="meme-grid">
-        <!-- IMAGE 1: Passed-out Bunny Image -->
-        <div class="meme-card" onclick="openMe(this)">
-            <img src="https://i.postimg.cc/T3MMqDh9/1000062723.jpg" alt="The Viral Incident">
-        </div>
-
-        <!-- IMAGE 2: Classroom Image -->
-        <div class="meme-card" onclick="openMe(this)">
-            <img src="https://i.postimg.cc/25HCwSPM/Designer-(2).jpg" alt="The Master's Classroom">
-        </div>
-
-        <!-- IMAGE 3: Martial Arts Poster -->
-        <div class="meme-card" onclick="openMe(this)">
-            <img src="https://i.postimg.cc/dtdtYvyH/Designer.png" alt="From Drunken Bunny To IP Master">
         </div>
     </div>
 
